@@ -1,0 +1,12 @@
+C:\Github\Edge_Orchestrator\src\EdgeOrchestrator.Contracts\bin\Debug\net8.0\EdgeOrchestrator.Contracts.deps.json
+C:\Github\Edge_Orchestrator\src\EdgeOrchestrator.Contracts\bin\Debug\net8.0\EdgeOrchestrator.Contracts.dll
+C:\Github\Edge_Orchestrator\src\EdgeOrchestrator.Contracts\bin\Debug\net8.0\EdgeOrchestrator.Contracts.pdb
+C:\Github\Edge_Orchestrator\src\EdgeOrchestrator.Contracts\obj\Debug\net8.0\EdgeOrchestrator.Contracts.GeneratedMSBuildEditorConfig.editorconfig
+C:\Github\Edge_Orchestrator\src\EdgeOrchestrator.Contracts\obj\Debug\net8.0\EdgeOrchestrator.Contracts.AssemblyInfoInputs.cache
+C:\Github\Edge_Orchestrator\src\EdgeOrchestrator.Contracts\obj\Debug\net8.0\EdgeOrchestrator.Contracts.AssemblyInfo.cs
+C:\Github\Edge_Orchestrator\src\EdgeOrchestrator.Contracts\obj\Debug\net8.0\EdgeOrchestrator.Contracts.csproj.CoreCompileInputs.cache
+C:\Github\Edge_Orchestrator\src\EdgeOrchestrator.Contracts\obj\Debug\net8.0\EdgeOrchestrator.Contracts.sourcelink.json
+C:\Github\Edge_Orchestrator\src\EdgeOrchestrator.Contracts\obj\Debug\net8.0\EdgeOrchestrator.Contracts.dll
+C:\Github\Edge_Orchestrator\src\EdgeOrchestrator.Contracts\obj\Debug\net8.0\refint\EdgeOrchestrator.Contracts.dll
+C:\Github\Edge_Orchestrator\src\EdgeOrchestrator.Contracts\obj\Debug\net8.0\EdgeOrchestrator.Contracts.pdb
+C:\Github\Edge_Orchestrator\src\EdgeOrchestrator.Contracts\obj\Debug\net8.0\ref\EdgeOrchestrator.Contracts.dll

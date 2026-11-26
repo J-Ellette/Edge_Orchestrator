@@ -1,0 +1,27 @@
+﻿<Window x:Class="EdgeOrchestrator.Tray.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:EdgeOrchestrator.Tray"
+        mc:Ignorable="d"
+        Title="Edge Orchestrator" Height="600" Width="900">
+    <Grid Margin="16">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+        <TextBlock Text="Edge Orchestrator" FontSize="24" FontWeight="SemiBold"/>
+        <Border Grid.Row="1" Margin="0,16" BorderBrush="#CCCCCC" BorderThickness="1" CornerRadius="6">
+            <ScrollViewer>
+                <StackPanel x:Name="ActivityFeed" Margin="12"/>
+            </ScrollViewer>
+        </Border>
+        <DockPanel Grid.Row="2">
+            <Button x:Name="ChatButton" DockPanel.Dock="Right" Width="90" Margin="8,0,0,0"
+                    Content="Ask" Click="ChatButton_Click"/>
+            <TextBox x:Name="ChatInput" Height="32" VerticalContentAlignment="Center"/>
+        </DockPanel>
+    </Grid>
+</Window>

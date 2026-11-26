@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/EdgeOrchestrator.Contracts/EdgeOrchestrator.Contracts.csproj" />
+    <Project Path="src/EdgeOrchestrator.Service/EdgeOrchestrator.Service.csproj" />
+    <Project Path="src/EdgeOrchestrator.Tray/EdgeOrchestrator.Tray.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/EdgeOrchestrator.Tests/EdgeOrchestrator.Tests.csproj" />
+  </Folder>
+</Solution>
